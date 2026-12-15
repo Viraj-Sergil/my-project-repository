@@ -1,0 +1,13 @@
+Week,Mode,Distance_km,Fuel_Liters,CO2_kg
+Week 1,Two-Wheeler,42,1.05,2.42
+Week 1,Bus,35,0.0,1.89
+Week 1,Metro/Walking,18,0.0,0.15
+Week 2,Two-Wheeler,30,0.75,1.73
+Week 2,Car,48,3.2,7.68
+Week 2,Bus,28,0.0,1.51
+Week 3,Two-Wheeler,38,0.95,2.19
+Week 3,Bus,40,0.0,2.16
+Week 3,Metro/Walking,22,0.0,0.18
+Week 4,Car,52,3.5,8.4
+Week 4,Bus,30,0.0,1.62
+Week 4,Two-Wheeler,25,0.62,1.43
